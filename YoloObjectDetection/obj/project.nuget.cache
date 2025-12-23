@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "L1TYnTpB+1c=",
+  "success": true,
+  "projectFilePath": "D:\\projecttraining\\YoloObjectDetection\\YoloObjectDetection.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\gupta\\.nuget\\packages\\microsoft.ml.onnxruntime\\1.22.0\\microsoft.ml.onnxruntime.1.22.0.nupkg.sha512",
+    "C:\\Users\\gupta\\.nuget\\packages\\microsoft.ml.onnxruntime.managed\\1.22.0\\microsoft.ml.onnxruntime.managed.1.22.0.nupkg.sha512",
+    "C:\\Users\\gupta\\.nuget\\packages\\sixlabors.imagesharp\\3.1.10\\sixlabors.imagesharp.3.1.10.nupkg.sha512",
+    "C:\\Users\\gupta\\.nuget\\packages\\system.memory\\4.5.5\\system.memory.4.5.5.nupkg.sha512",
+    "C:\\Users\\gupta\\.nuget\\packages\\system.numerics.tensors\\9.0.0\\system.numerics.tensors.9.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
